@@ -1,0 +1,2 @@
+Alexandria, Noto Sans, and Noto Sans Arabic are the public brand typefaces.
+These font files were copied from the Quran by Yusur brand kit. Their SIL Open Font License texts accompany them in this directory.
