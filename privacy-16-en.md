@@ -1,6 +1,6 @@
 # Privacy Policy
 
-Quran by Yusur · Version 1.6.0 · Recite (public beta) · Updated 21 December 2026
+Quran by Yusur · Versions 1.6.0 to 1.6.2 · Recite (public beta) · Updated 28 December 2026
 
 ## Your choice
 
@@ -33,6 +33,10 @@ After you enable Recite, Quran Lab may receive unlinked product-interaction and 
 ## Reading and listening
 
 You can read without signing in. Your reading place, saved pages, preferences, favourites, downloads and listening position are kept locally. Your device settings determine whether reader preferences are included in backups. Downloaded recitations are excluded. Delete downloads in the app or use Reset all local data in Settings for reader data. Local update and rating history may remain to avoid repeated prompts.
+
+If this build includes Friday reading, its reminder choice, time, skipped or completed dates, Al-Kahf progress and saved return position remain on your device. The app asks for notification permission only when you choose Allow notifications. A local system reminder can name Friday reading and Al-Kahf, without displaying your reading progress. Turning Friday reading off cancels its pending reminders, while Reset all local data clears its settings and saved positions. Friday reading sends no reading data to us.
+
+If Khatm Planner is available in this build, it keeps your chosen plan, confirmed reading ranges and dates, optional reading time, Past Khatms and temporary return position on this device. The planner does not use the microphone or create automatic progress from listening or Recite. It adds no reminder or permission request in this phase. You can delete planner data independently or with Reset all local data. It sends no planner data to Quran Lab or us.
 
 The Mushaf and bundled study texts work offline. Streaming or downloading recitations requests recordings and timing data from MP3Quran or Quran Foundation. The provider and your internet provider receive connection information such as your IP address. The provider can see the requested reciter and surah. The app may check Apple’s App Store for updates up to once a day. Support and social links open outside the app only when you choose them.
 
